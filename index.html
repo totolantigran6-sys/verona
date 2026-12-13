@@ -1,0 +1,485 @@
+﻿
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e7">
+    <meta name="description" content="VERONA — концепция итальянского ресторана. Авторская кухня, атмосфера Италии и гастрономические впечатления.">
+    <title>VERONA — Итальянский ресторан</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        <p>Benvenuti a VERONA — вкус настоящей Италии</p>
+    </div>
+
+    <header class="header" id="top">
+        <a href="#top" class="logo">VERONA<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="#about">О ресторане</a>
+            <a href="#menu">Меню</a>
+            <a href="#chef">Шеф-повар</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#booking" class="header-button">Забронировать столик</a>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">RISTORANTE ITALIANO · EST. 2026</p>
+
+                <h1>
+                    Вкус<br>
+                    настоящей<br>
+                    <em>Италии.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Место, где итальянские традиции встречаются
+                    с современной гастрономией. Каждое блюдо —
+                    маленькая история со вкусом Италии.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="button button-primary">Открыть меню</a>
+                    <a href="#about" class="text-link">Открыть для себя VERONA <span>↗</span></a>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>ТРАДИЦИИ · ВКУС · АТМОСФЕРА</span>
+                <a href="#about">ЛИСТАЙТЕ ВНИЗ ↓</a>
+            </div>
+
+            <div class="hero-side-text">LA DOLCE VITA</div>
+        </section>
+
+        <section class="intro section" id="about">
+            <div class="intro-top">
+                <p class="eyebrow">BENVENUTI A VERONA</p>
+                <span class="section-number">01 / 06</span>
+            </div>
+
+            <div class="intro-grid">
+                <div class="intro-heading">
+                    <h2>Италия —<br>это больше,<br><em>чем кухня.</em></h2>
+                    <div class="decorative-line"></div>
+                </div>
+
+                <div class="intro-text">
+                    <p class="large-text">
+                        Это искусство наслаждаться моментом,
+                        собираться за одним столом и делиться
+                        тем, что действительно важно.
+                    </p>
+
+                    <p>
+                        VERONA — концепция ресторана, вдохновлённая
+                        атмосферой итальянских городов, семейными
+                        традициями и любовью к хорошей кухне.
+                        Мы объединили знакомые вкусы и современные
+                        гастрономические идеи.
+                    </p>
+
+                    <a href="#story" class="button button-outline">Наша история</a>
+                </div>
+            </div>
+
+            <div class="intro-image" id="story">
+                <img src="images/restaurant.jpg" alt="Атмосфера итальянского ресторана">
+                <div class="intro-image-caption">
+                    <span>UN POSTO SPECIALE</span>
+                    <span>Место для особенных моментов</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="quote-inner">
+                <span class="quote-mark">“</span>
+                <p>
+                    Хорошая еда объединяет людей.
+                    Именно в этом заключается настоящее
+                    искусство итальянской кухни.
+                </p>
+                <span class="quote-author">— FILOSOFIA VERONA</span>
+            </div>
+        </section>
+
+        <section class="menu-section section" id="menu">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">IL NOSTRO MENU</p>
+                    <h2>Вкус, который<br><em>остаётся в памяти.</em></h2>
+                </div>
+                <p class="section-description">
+                    От домашней пасты до изысканных десертов —
+                    откройте для себя нашу коллекцию вкусов.
+                </p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-button active" type="button" data-filter="all">Всё меню</button>
+                <button class="filter-button" type="button" data-filter="pasta">Паста</button>
+                <button class="filter-button" type="button" data-filter="main">Основные блюда</button>
+                <button class="filter-button" type="button" data-filter="dessert">Десерты</button>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="menu-card" data-category="pasta">
+                    <div class="menu-card-image">
+                        <img src="images/pasta.jpg" alt="Итальянская паста">
+                        <span class="dish-tag">SCELTA DELLO CHEF</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Паста Карбонара</h3>
+                            <span>790 ₽</span>
+                        </div>
+                        <p>Паста, сливочный соус, сыр и ароматные специи.</p>
+                        <span class="menu-card-category">PASTA · ITALIA</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="main">
+                    <div class="menu-card-image">
+                        <img src="images/steak.jpg" alt="Мясное блюдо">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Стейк с розмарином</h3>
+                            <span>1 490 ₽</span>
+                        </div>
+                        <p>Сочное мясо, ароматный розмарин и овощной гарнир.</p>
+                        <span class="menu-card-category">SECONDI · SIGNATURE</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="dessert">
+                    <div class="menu-card-image">
+                        <img src="images/dessert.jpg" alt="Итальянский десерт">
+                        <span class="dish-tag">DOLCE MOMENTO</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Тирамису</h3>
+                            <span>490 ₽</span>
+                        </div>
+                        <p>Нежный десерт с кофейными нотами и какао.</p>
+                        <span class="menu-card-category">DOLCI · ITALIA</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="pasta">
+                    <div class="menu-card-image">
+                        <img src="images/ravioli.jpg" alt="Равиоли с начинкой">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Равиоли</h3>
+                            <span>850 ₽</span>
+                        </div>
+                        <p>Итальянская паста с нежной начинкой и соусом.</p>
+                        <span class="menu-card-category">PASTA · FATTO A MANO</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="main">
+                    <div class="menu-card-image">
+                        <img src="images/pizza.jpg" alt="Итальянская пицца">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Пицца Маргарита</h3>
+                            <span>690 ₽</span>
+                        </div>
+                        <p>Томатный соус, моцарелла и свежий базилик.</p>
+                        <span class="menu-card-category">PIZZA · NAPOLI</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="dessert">
+                    <div class="menu-card-image">
+                        <img src="images/cannoli.jpg" alt="Итальянские канноли">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-title">
+                            <h3>Канноли</h3>
+                            <span>450 ₽</span>
+                        </div>
+                        <p>Хрустящие трубочки с нежным кремом.</p>
+                        <span class="menu-card-category">DOLCI · SICILIA</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="menu-note">Цены и позиции представлены для демонстрационного проекта.</p>
+        </section>
+
+        <section class="chef-section section" id="chef">
+            <div class="chef-image">
+                <img src="images/chef.jpg" alt="Шеф-повар VERONA">
+                <div class="chef-image-caption">PASSIONE PER LA CUCINA</div>
+            </div>
+
+            <div class="chef-content">
+                <p class="eyebrow">IL NOSTRO CHEF</p>
+                <h2>Искусство<br>создавать <em>вкус.</em></h2>
+
+                <p class="chef-name">Александр Вернер</p>
+                <p class="chef-position">ШЕФ-ПОВАР · VERONA</p>
+
+                <p class="chef-description">
+                    В основе кухни VERONA — уважение к продуктам,
+                    внимание к деталям и вдохновение итальянскими
+                    гастрономическими традициями.
+                </p>
+
+                <p class="chef-description">
+                    Каждое блюдо — это сочетание характера,
+                    текстуры и гармонии вкусов.
+                </p>
+
+                <div class="chef-stats">
+                    <div>
+                        <strong>15+</strong>
+                        <span>Лет опыта в концепции персонажа</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Любовь к гастрономии</span>
+                    </div>
+                </div>
+
+                <blockquote>
+                    «Настоящая кухня начинается
+                    с уважения к продукту».
+                </blockquote>
+
+                <p class="demo-note">Персонаж и его биография вымышлены и созданы для демонстрационного проекта.</p>
+            </div>
+        </section>
+
+        <section class="experience-section section">
+            <div class="experience-heading">
+                <p class="eyebrow">L'ATMOSFERA</p>
+                <h2>Почувствуйте<br><em>dolce vita.</em></h2>
+            </div>
+
+            <div class="experience-grid">
+                <div class="experience-item">
+                    <span>01</span>
+                    <h3>Атмосфера</h3>
+                    <p>Уютное пространство для встреч, разговоров и особенных вечеров.</p>
+                </div>
+
+                <div class="experience-item">
+                    <span>02</span>
+                    <h3>Ингредиенты</h3>
+                    <p>Внимание к качеству продуктов и гармонии каждого сочетания.</p>
+                </div>
+
+                <div class="experience-item">
+                    <span>03</span>
+                    <h3>Гостеприимство</h3>
+                    <p>Итальянская традиция встречать гостей с теплом и заботой.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">LA BELLEZZA DI VERONA</p>
+                    <h2>Моменты,<br><em>которые хочется сохранить.</em></h2>
+                </div>
+                <p class="section-description">
+                    Атмосфера, детали и гастрономия —
+                    взгляните на мир VERONA.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-large">
+                    <img src="images/gallery-1.jpg" alt="Интерьер ресторана VERONA">
+                    <span>ATMOSFERA</span>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery-2.jpg" alt="Итальянская сервировка">
+                    <span>DETTAGLI</span>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery-3.jpg" alt="Итальянская кухня">
+                    <span>CUCINA</span>
+                </div>
+
+                <div class="gallery-item gallery-tall">
+                    <img src="images/gallery-4.jpg" alt="Уютный вечер в ресторане">
+                    <span>LA DOLCE VITA</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews-section section" id="reviews">
+            <div class="reviews-heading">
+                <p class="eyebrow">LE PAROLE DEGLI OSPITI</p>
+                <h2>Тёплые слова<br><em>наших гостей.</em></h2>
+            </div>
+
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>«Прекрасная атмосфера, внимание к деталям и блюда, которые хочется попробовать снова».</p>
+                    <span>АННА · ДЕМОНСТРАЦИОННЫЙ ОТЗЫВ</span>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>«Именно так я представляю уютный итальянский вечер. Очень красивая подача».</p>
+                    <span>МАРИЯ · ДЕМОНСТРАЦИОННЫЙ ОТЗЫВ</span>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>«Место, в котором хочется провести время с близкими и насладиться хорошей кухней».</p>
+                    <span>АЛЕКСЕЙ · ДЕМОНСТРАЦИОННЫЙ ОТЗЫВ</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="booking-section section" id="booking">
+            <div class="booking-grid">
+                <div class="booking-content">
+                    <p class="eyebrow">PRENOTA UN TAVOLO</p>
+                    <h2>Ваш столик<br>уже <em>ждёт.</em></h2>
+                    <p>
+                        Запланируйте особенный вечер в атмосфере
+                        итальянского гостеприимства.
+                    </p>
+
+                    <div class="booking-contact">
+                        <span>ORARI DI APERTURA</span>
+                        <p>Ежедневно · 12:00–23:00</p>
+                    </div>
+                </div>
+
+                <form class="booking-form" id="booking-form">
+                    <h3>Бронирование столика</h3>
+                    <p>Заполните форму, чтобы оставить демонстрационную заявку.</p>
+
+                    <div class="form-row">
+                        <label for="booking-name">Ваше имя</label>
+                        <input type="text" id="booking-name" name="name" placeholder="Как к вам обращаться?" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="booking-phone">Телефон</label>
+                        <input type="tel" id="booking-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+
+                    <div class="form-two-columns">
+                        <div class="form-row">
+                            <label for="booking-date">Дата</label>
+                            <input type="date" id="booking-date" name="date" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="booking-guests">Гостей</label>
+                            <select id="booking-guests" name="guests" required>
+                                <option value="">Выбрать</option>
+                                <option value="1">1 гость</option>
+                                <option value="2">2 гостя</option>
+                                <option value="3">3 гостя</option>
+                                <option value="4">4 гостя</option>
+                                <option value="5">5 гостей</option>
+                                <option value="6">6 гостей</option>
+                                <option value="7+">7 и более</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="button button-primary booking-submit">
+                        Оставить заявку <span>↗</span>
+                    </button>
+
+                    <p class="form-message" id="form-message" aria-live="polite"></p>
+
+                    <p class="form-disclaimer">
+                        Демонстрационная форма. Заявка пока не отправляется ресторану.
+                    </p>
+                </form>
+            </div>
+        </section>
+
+        <section class="final-banner">
+            <div class="final-banner-content">
+                <p class="eyebrow">CI VEDIAMO PRESTO</p>
+                <h2>La vita è bella.<br><em>Италия ближе, чем кажется.</em></h2>
+                <a href="#booking" class="button button-light">Забронировать столик</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#top" class="logo">VERONA<span>.</span></a>
+                <p>Итальянская гастрономия.<br>Искусство наслаждаться моментом.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>НАВИГАЦИЯ</h3>
+                <a href="#about">О ресторане</a>
+                <a href="#menu">Меню</a>
+                <a href="#chef">Шеф-повар</a>
+                <a href="#gallery">Галерея</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>КОНТАКТЫ</h3>
+                <span>Адрес будет добавлен</span>
+                <span>Телефон будет добавлен</span>
+                <span>Время работы: 12:00–23:00</span>
+            </div>
+
+            <div class="footer-column">
+                <h3>СВЯЗЬ</h3>
+                <a href="#booking">Бронирование</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 VERONA. DEMO PROJECT.</span>
+            <span>DESIGNED BY TIKDEV</span>
+            <a href="#top">НАВЕРХ ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
